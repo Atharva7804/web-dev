@@ -1,0 +1,47 @@
+/* Basic reset */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%;width: ; }
+body { font-family: Arial, Helvetica, sans-serif; line-height: 1.5; color: #222; background: #f6f7fb; }
+
+.site-wrapper { max-width: 1100px; margin: 24px auto; background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 6px 18px rgba(20,30,60,0.08); }
+
+/* Header */
+.site-header { display:flex; justify-content: space-between; align-items: center; padding: 18px 24px; background:linear-gradient(45deg, black, transparent);; color: #fff; }
+.site-header .logo { font-weight: 700; font-size: 1.25rem; }
+.site-header .social a { color: rgba(255,255,255,0.9); margin-left: 14px; text-decoration: none; font-size: .95rem; }
+
+/* Navigation */
+.main-nav { background: #ffffff; border-bottom: 1px solid #e6e9ef; }
+.main-nav ul { display: flex; list-style: none; gap: 8px; padding: 10px 20px; }
+.main-nav a { display: block; padding: 10px 14px; color: #0f1724; text-decoration: none; border-radius: 6px; }
+.main-nav a:hover { background: #eef4ff; }
+
+/* Content area: sidebar + main */
+.content-area { display: grid; grid-template-columns: 260px 1fr; gap: 22px; padding: 22px; }
+.sidebar { background: #f8fafc; padding: 16px; border-radius: 8px; border: 1px solid #eef1f6; }
+.sidebar h2 { font-size: 1.1rem; margin-bottom: 10px; }
+.sidebar p { font-size: .95rem; margin-bottom: 8px; }
+
+.main-content { padding: 4px 2px; }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.card { background: #fff; border: 1px solid #e9eef6; border-radius: 8px; padding: 12px; box-shadow: 0 4px 10px rgba(12,18,28,0.03); }
+.card h3 { font-size: 1rem; margin-bottom: 8px; }
+.card img { width: 100%; height: auto; border-radius: 6px; margin-bottom: 10px; display: block; }
+.card p { font-size: .95rem; color: #334155; }
+
+/* Footer */
+.site-footer { padding: 14px 22px; text-align: center; background: #fafbff; border-top: 1px solid #eef1f6; font-size: .95rem; }
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+	.content-area { grid-template-columns: 1fr; }
+	.cards { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 560px) {
+	.site-header { padding: 12px 14px; }
+	.main-nav ul { flex-wrap: wrap; gap: 6px; padding: 8px 12px; }
+	.cards { grid-template-columns: 1fr; }
+	.site-wrapper { margin: 12px; }
+}
+
